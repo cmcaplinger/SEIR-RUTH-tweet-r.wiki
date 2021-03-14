@@ -1,10 +1,16 @@
 # Tweet-r CSS Style Guide
-Leads: Sandy, Mike, Caitlin
+* Leads: Sandy, Mike, Caitlin
+* [Interactive Wireframe Link](https://xd.adobe.com/view/8e378082-f5fd-4bf2-b51e-bf42a3d5945d-db64/?fullscreen&hints=off)
 
-## Font 
-### (Profile name/menu = Oswald; body/accent = Questrial)
-https://fonts.google.com/specimen/Oswald?preview.text_type=custom
-https://fonts.google.com/specimen/Questrial?preview.text_type=custom#license
+## Assignments
+* Sandy: tweet card component (user picture, user name, timestamp, body, like, comment)
+* Mike: form to create/edit/destroy tweets && profile page
+* Caitlin: menu component && light vs dark mode (JS toggle)
+## Font
+* Profile Name/Menu Text = [Oswald](https://fonts.google.com/specimen/Oswald?preview.text_type=custom)
+* Body/Accents = [Questrial](https://fonts.google.com/specimen/Questrial?preview.text_type=custom#license)
+
+### Import Code
 
 `<style>`
 `@import url('https://fonts.googleapis.com/css2?family=Oswald&family=Questrial&display=swap');`
@@ -13,9 +19,11 @@ https://fonts.google.com/specimen/Questrial?preview.text_type=custom#license
 `font-family: 'Oswald', sans-serif;`
 `font-family: 'Questrial', sans-serif;`
 
-## Color (Can define global variable names on Tuesday)
-![](https://drive.google.com/file/d/1kM4nUjFBIFwnL7NSxIos6FoGRodVBt_4/view?usp=sharing)
-https://coolors.co/0d1321-f1f7ed-91c7b1-ef8354-8884ff 
+## Color
+![](https://ibb.co/qRBnNDH)
+[Palette](https://coolors.co/0d1321-f1f7ed-91c7b1-ef8354-8884ff )
+
+### Import Code
 
 `/* CSS HEX */`
 `--rich-black-fogra-29: #0d1321ff;`
@@ -63,9 +71,6 @@ https://coolors.co/0d1321-f1f7ed-91c7b1-ef8354-8884ff
 `$gradient-bottom-left: linear-gradient(315deg, #0d1321ff, #f1f7edff, #91c7b1ff, #ef8354ff, #8884ffff);`
 `$gradient-radial: radial-gradient(#0d1321ff, #f1f7edff, #91c7b1ff, #ef8354ff, #8884ffff);`
 
-## Assignments
-* Sandy: tweet card component (user picture, user name, timestamp, body, like, comment)
-* Mike: form to create/edit/destroy tweets && profile page
-* Caitlin: menu component && light vs dark mode (JS toggle)
 
-## Wireframe Link
+
+
