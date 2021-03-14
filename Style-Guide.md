@@ -6,9 +6,11 @@
 * Sandy: tweet card component (user picture, user name, timestamp, body, like, comment)
 * Mike: form to create/edit/destroy tweets && profile page
 * Caitlin: menu component && light vs dark mode (JS toggle)
+
 ## Font
 * Profile Name/Menu Text = [Oswald](https://fonts.google.com/specimen/Oswald?preview.text_type=custom)
 * Body/Accents = [Questrial](https://fonts.google.com/specimen/Questrial?preview.text_type=custom#license)
+![Font Sample](https://imgur.com/thD25fZ.png)
 
 ### Import Code
 
