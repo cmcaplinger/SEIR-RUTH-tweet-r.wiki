@@ -20,8 +20,7 @@
 `font-family: 'Questrial', sans-serif;`
 
 ## Color
-![](https://ibb.co/qRBnNDH)
-[Palette](https://coolors.co/0d1321-f1f7ed-91c7b1-ef8354-8884ff )
+![https://coolors.co/0d1321-f1f7ed-91c7b1-ef8354-8884ff](https://imgur.com/4KPI8ys.png)
 
 ### Import Code
 
