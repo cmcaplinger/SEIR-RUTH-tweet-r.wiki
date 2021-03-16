@@ -7,6 +7,11 @@
 * Mike: form to create/edit/destroy tweets && profile page
 * Caitlin: menu component && light vs dark mode (JS toggle)
 
+## Mobile Dimensions
+* Reference: iPhone 12 Pro Max
+* Dimensions: 428px w x 926px h
+* Side Gutter: 37px on each side
+
 ## Font
 * Profile Name/Menu Text = [Oswald](https://fonts.google.com/specimen/Oswald?preview.text_type=custom)
 * Body/Accents = [Questrial](https://fonts.google.com/specimen/Questrial?preview.text_type=custom#license)
