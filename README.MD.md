@@ -22,4 +22,3 @@ Tweet-r is a mobile site that allows multiple users to create a series of short 
 ### Git/Heroku/Documentation
 * CM Caplinger: Git, README and Wiki Organization
 * Josh Miller: Heroku
-## Program Credits
