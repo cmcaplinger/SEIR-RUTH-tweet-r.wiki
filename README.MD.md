@@ -1,7 +1,7 @@
 # Tweet-r App by SEIR-RUTH Group #1
 created by Rosa Bautista, Sandy Dinh, German Castillo, CM Caplinger, Daniel Cloudt, Alex Belardi, Josh Miller, Mike O'Dell, Sawyer Aviram
 
-## Deployed Application <<PUT LINK
+## [Deployed Application](https://young-harbor-03363.herokuapp.com/)
 * Tweet-r is a mobile site that allows multiple users to create a series of short entries. Other users can interact with the entries by liking and commenting.
 * When the user lands on the home page of the website they will see a mobile-first design that displays all previously submitted tweets in descending order starting with the most recent tweet first. Each tweet is a card component that displays a user photo, the tweet, the amount of likes each tweet has and a timestamp. 
 * When the user clicks on each tweet, they are taken to a show page where they will also see the comments that have been made on that specific tweet. 
