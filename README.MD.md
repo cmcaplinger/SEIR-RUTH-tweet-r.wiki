@@ -8,10 +8,10 @@ created by Rosa Bautista, Sandy Dinh, German Castillo, CM Caplinger, Daniel Clou
 * Rosa Bautista
 * Daniel Cloudt
 ### React
-* German Castillo
-* Alex Belardi
-* Josh Miller
-* Sawyer Aviram
+* German Castillo: Create Tweet Component, Profile Page
+* Alex Belardi: Home Page, Like Component, Profile Page
+* Josh Miller: Home Page, Tweet Card, Profile Page
+* Sawyer Aviram: React Router, Profile Page
 ### CSS
 * Sandy Dinh: Tweet Card Component
 * CM Caplinger: Navigation Component
@@ -19,6 +19,8 @@ created by Rosa Bautista, Sandy Dinh, German Castillo, CM Caplinger, Daniel Clou
 ### Git/Heroku/Documentation
 * CM Caplinger: Git, README and Wiki Organization
 * Josh Miller: Heroku
+
+## Style Guide
 
 
 
