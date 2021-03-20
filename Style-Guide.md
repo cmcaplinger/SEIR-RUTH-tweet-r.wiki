@@ -5,7 +5,7 @@
 ## Assignments
 * Sandy: tweet card component (user picture, user name, timestamp, body, like, comment)
 * Mike: form to create/edit/destroy tweets && profile page
-* Caitlin: menu component && light vs dark mode (JS toggle)
+* Caitlin: menu component
 
 ## Mobile Dimensions
 * Reference: iPhone 12 Pro Max
