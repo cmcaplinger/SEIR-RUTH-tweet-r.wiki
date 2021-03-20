@@ -2,6 +2,7 @@
 created by Rosa Bautista, Sandy Dinh, German Castillo, CM Caplinger, Daniel Cloudt, Alex Belardi, Josh Miller, Mike O'Dell, Sawyer Aviram
 
 ## Deployed Application <<PUT LINK
+Tweet-r is a mobile site that allows multiple users to create a series of short entries. Other users can interact with the entries by liking and commenting.
 
 ## Roles & Responsibilities
 ### Ruby on Rails
