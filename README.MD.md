@@ -6,7 +6,7 @@ Tweet-r is a mobile site that allows multiple users to create a series of short 
 
 ## Roles & Responsibilities
 ### Ruby on Rails
-* Rosa Bautista
+* Rosa Bautista: API set up and create database, create migration files, create routes, controller, add presentation data
 * Daniel Cloudt
 ### React
 * German Castillo: Create Tweet Component, Profile Page
