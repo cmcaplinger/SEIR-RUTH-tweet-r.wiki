@@ -20,7 +20,7 @@ created by Rosa Bautista, Sandy Dinh, German Castillo, CM Caplinger, Daniel Clou
 * CM Caplinger: Git, README and Wiki Organization
 * Josh Miller: Heroku
 
-## Style Guide
+## [Style Guide](https://github.com/cmcaplinger/SEIR-RUTH-tweet-r/wiki/Style-Guide)
 
 
 
