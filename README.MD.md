@@ -9,6 +9,7 @@ Tweet-r is a mobile site that allows multiple users to create a series of short 
 * Rosa Bautista: Migration Files, Created Routes, Controllers, Created Presentation Data
 * Daniel Cloudt: Deployment Heroku for Rails, DB Seed, Cors, Controllers Assist
 ### React
+[React Guide](https://github.com/cmcaplinger/SEIR-RUTH-tweet-r/wiki/React-Guide)
 * German Castillo: Create Tweet Component, Profile Page
 * Alex Belardi: Home Page, Like Component, Profile Page
 * Josh Miller: Home Page, Tweet Card, Profile Page
